@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "AI Companion App",
+    "slug": "ai-companion-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "web": {
+      "build": {
+        "babel": {
+          "include": ["@expo/metro-runtime"]
+        }
+      },
+      "bundler": "metro"
+    }
+  }
+}
